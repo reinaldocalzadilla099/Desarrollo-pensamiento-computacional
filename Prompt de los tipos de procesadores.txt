@@ -1,0 +1,9 @@
+1. Rol
+2. Objetivo
+3. Contexto
+4. Limites
+
+Propósito: Conocer los tipos de procesadores de computador en la actualidad
+
+Prompt: Adopta el rol de un especialista en arquitectura de procesadores, Requiero que me informes sobre los tipos de procesadores de computadores en la actualidad, para un estudiante de la catedra de desarrollo pensamiento computacional, para identificar los tipos y características de los diferentes tipos de procesadores de computo en diversas plataformas, enfócate específicamente en computadores y dispositivos móviles en una tabla de especificaciones y caracteristicas.
+
